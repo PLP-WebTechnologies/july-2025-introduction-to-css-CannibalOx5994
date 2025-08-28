@@ -1,0 +1,49 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+}
+
+/* ===== Header ===== */
+#header {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.subtitle {
+  font-style: italic;
+  color: #ccc;
+}
+
+/* ===== Sections ===== */
+main {
+  padding: 20px;
+}
+
+/* ===== Box Model Demo ===== */
+.box {
+  width: 200px;                /* content width */
+  padding: 20px;               /* inside spacing */
+  margin: 15px;                /* outside spacing */
+  border: 3px solid #4CAF50;   /* border */
+  background-color: #e0ffe0;   /* content background */
+}
+
+.box.highlight {
+  border-color: #ff9800;
+  background-color: #fff3e0;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #333;
+  color: white;
+  margin-top: 20px;
+}
